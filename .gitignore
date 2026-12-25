@@ -1,0 +1,10 @@
+node_modules/
+.catalystrc
+.build/
+*.log
+.env
+REPO.json
+# Made by "npm run build"
+functions/products_ts/build/
+# Holds your access key
+functions/products_ts/catalyst-config.json

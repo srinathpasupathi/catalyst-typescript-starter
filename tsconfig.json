@@ -1,0 +1,26 @@
+{
+  "compilerOptions": {
+    "target": "es2024",
+    "lib": ["es2024"],
+    "types": ["node"],
+    "module": "nodenext",
+
+    "strict": true,
+    "noUncheckedIndexedAccess": true,
+    "exactOptionalPropertyTypes": true,
+    "noImplicitReturns": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUnusedLocals": true,
+
+    // tsc only checks. esbuild writes the JavaScript, and Node.js runs the tests from the .ts files.
+    "noEmit": true,
+    "allowImportingTsExtensions": true,
+    "erasableSyntaxOnly": true,
+    "verbatimModuleSyntax": true,
+
+    // The type files of the @zcatalyst packages name browser types (Window, BodyInit, HeadersInit).
+    // Without this line, a project that has no "dom" in "lib" gets errors from inside node_modules.
+    "skipLibCheck": true
+  },
+  "include": ["src", "test"]
+}

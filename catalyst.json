@@ -1,0 +1,10 @@
+{
+  "functions": {
+    "targets": ["products_ts"],
+    "ignore": ["catalyst-config.example.json"],
+    "source": "functions",
+    "scripts": {
+      "predeploy": "cd .. && npm run build"
+    }
+  }
+}
