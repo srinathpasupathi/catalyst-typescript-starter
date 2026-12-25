@@ -71,7 +71,7 @@ The quickest way is to open the folder in a coding agent and paste the prompt fr
    cp functions/products_ts/catalyst-config.example.json functions/products_ts/catalyst-config.json
    ```
 
-4. **Install, link and deploy.** The deploy builds first and then prints the function URL.
+4. **Install, link and deploy.** The deploy builds first and then prints the function URL. The project ID is in the [General settings](https://docs.catalyst.zoho.com/en/getting-started/set-up-a-catalyst-project/general-settings/) of your project, and the org ID is part of the [console URL](https://docs.catalyst.zoho.com/en/getting-started/catalyst-organizations/).
 
    ```bash
    npm ci
