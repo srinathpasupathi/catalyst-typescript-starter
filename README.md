@@ -1,8 +1,10 @@
 # TypeScript starter for Catalyst by Zoho
 
-A serverless REST API written in strict TypeScript for [Catalyst by Zoho](https://catalyst.zoho.com/): one Advanced I/O function, typed Data Store rows, and a build that runs by itself before every deploy.
+A REST API written in strict TypeScript for [Catalyst by Zoho](https://catalyst.zoho.com/): one Advanced I/O function, typed Data Store rows, and a build that runs by itself before every deploy.
 
 I work on Catalyst at Zoho. This is my own example, not an official Zoho product.
+
+**About Catalyst by Zoho:** it is an [agent-ready, full-stack cloud](https://catalyst.zoho.com/). One project brings front-end hosting, functions, app hosting, databases, file storage, sign-in, jobs, events and AI services. Coding agents can work with it through [agent skills](https://catalyst.zoho.com/catalyst-agent-skills.html), an [MCP server](https://docs.catalyst.zoho.com/en/ai-toolkit/catalyst-mcp-server/overview/) and a [CLI mode without prompts](https://docs.catalyst.zoho.com/en/ai-toolkit/ni-cli/motivation/).
 
 Catalyst functions run JavaScript. So the build checks the types, puts your code and the SDK into one plain JavaScript file, and writes it into the function folder. The rest of this repo is what you need to trust that: types that match what Data Store really sends, tests on the TypeScript source, and log lines that name your `.ts` files.
 
